@@ -12,6 +12,7 @@ name: Recopier les archives de Dix Mille Escales (dépôt de réserve)
 on:
   schedule:
     - cron: "23 4 * * *"
+    - cron: "47 */6 * * *"   # passages de secours : GitHub saute parfois les horaires des dépôts récents
   workflow_dispatch:
 
 permissions:
